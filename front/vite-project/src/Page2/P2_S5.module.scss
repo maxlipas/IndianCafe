@@ -1,0 +1,94 @@
+@mixin Sec5 {
+    width: 1185px;
+    height: 708px;
+    display: flex;
+    position: relative;
+    align-items: flex-end;
+    justify-content: flex-start;
+    .left {
+        width: 490px;
+        height: 628px;
+        display: flex;
+        flex-direction: column;
+        padding: 35px;
+        justify-content: space-between;
+        background-color: white;
+        position: relative;
+        z-index: 2;
+        p {
+            font-size: 40px;
+            color: #E3C08D;
+        }
+        .list {
+            width: 402px;
+            height: 440px;
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            justify-content: space-between;
+            .item {
+                width: 368px;
+                height: 64px;
+                display: flex;
+                flex-direction: column;
+                align-items: start;
+                justify-content: space-evenly;
+                p {
+                    font-size: 16px;
+                    color: #808080;
+                }
+                .row {
+                    width: 368px;
+                    height: 30px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    :nth-child(1) {
+                        font-size: 20px;
+                        color: #0F1622;
+                    }
+                    :nth-child(2) {
+                        font-size: 16px;
+                        color: #E3C08D;
+                    }
+                    :nth-child(3) {
+                        font-size: 20px;
+                        color: #E3C08D;
+                    }
+                }
+            }
+        }
+    }
+    .right {
+        width: 798px;
+        height: 676px;
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: flex-end;
+        justify-content: space-between;
+        position: absolute;
+        top: 0;
+        right: 0;
+        z-index: 1;
+        .photos {
+            width: 798px;
+            height: 310px;
+            display: flex;
+            flex-direction: row;
+            align-items: flex-start;
+            justify-content: space-between;
+        }
+    }
+}
+.Sec5 {
+    width: 100vw;
+    height: 908px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #0D1518;
+
+    .Centr {
+        @include Sec5;
+    }
+}

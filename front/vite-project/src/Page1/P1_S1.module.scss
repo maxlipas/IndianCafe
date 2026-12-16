@@ -1,0 +1,50 @@
+.Sec1{
+    width: 100vw;
+    height: 810px;
+    background-image: url(../assets/heroBg.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    .Centr{
+        width: 1202px;
+        height: 474px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        .left{
+            width: 509px;
+            height: 356px;
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            justify-content: space-between;
+            p{
+                font-size: 36px;
+                color: #A26100;
+            }
+            h1{
+                font-size: 50px;
+                color: black;
+            }
+            :nth-child(3){
+                font-size: 20px;
+                color: #808080;
+            }
+            .knopka{
+                width: 210px;
+                height: 60px;
+                color: white;
+                background-color: #A26100;
+                display: flex;
+                cursor: pointer;
+                align-items: center;
+                justify-content: center;
+                border: none;
+                font-size: 16px;
+            }
+        }
+    }
+}

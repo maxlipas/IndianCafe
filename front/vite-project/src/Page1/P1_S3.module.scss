@@ -1,0 +1,104 @@
+@mixin Sec3{
+    width: 1165px;
+    height: 628px;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    .left{
+        width: 716px;
+        height: 628px;
+        display: flex;
+        align-items: start;
+        justify-content: space-between;
+        .photo1{
+            width: 347px;
+            height: 572px;
+            position: relative;
+            top: 50px;
+            background-image: url(../assets/story1.png);
+            --cut: 70px;
+            clip-path: polygon(
+            0 0,     
+            calc(100% - var(--cut)) 0, 
+            100% var(--cut), 
+            100% 100%,  
+            var(--cut) 100%,  
+            0 100%      
+            );
+        }
+        .photo2{
+            width: 347px;
+            height: 572px;
+            background-image: url(../assets/story2.png);
+            --cut: 70px;
+            clip-path: polygon(
+            0 0,     
+            calc(100% - var(--cut)) 0, 
+            100% 0, 
+            100% 100%,  
+            var(--cut) 100%,  
+            0 calc(100% - var(--cut))    
+            );
+        }
+    }
+    .right{
+        width: 570px;
+        height: 386px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: white;
+        position: relative;
+        right: 120px;
+        bottom: 10px;
+        --cut: 70px;
+        clip-path: polygon(
+        0 0,     
+        calc(100% - var(--cut)) 0, 
+        100% var(--cut), 
+        100% 100%,  
+        var(--cut) 100%,  
+        0 100%      
+        );
+        .Centr{
+            width: 410px;
+            height: 306px;
+            display: flex;
+            align-items: start;
+            flex-direction: column;
+            justify-content: space-around;
+            :nth-child(1){
+                color: #E3C08D;
+                font-size: 36px;  
+            }
+            :nth-child(2){
+                color: black;
+                font-size: 36px;
+            }
+            :nth-child(3){
+                color: #808080;
+                font-size: 16px;
+            }
+            .knopka{
+                width: 115px;
+                height: 24px;
+                background:none;
+                border: none;
+                color: #D7B686;
+                font-size: 16px;
+                cursor: pointer;
+            }
+        }
+    }
+}
+.Sec3{
+    width: 100vw;
+    height: 788px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #0B0E11;
+    .Centr{
+        @include Sec3;
+    }
+}

@@ -1,0 +1,35 @@
+@mixin Sec7{
+    width: 1170px;
+    height: 662px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    p{
+        font-size: 36px;
+        color: #E3C08D;
+    }
+    h1{
+        font-size: 36px;
+        color: white;
+    }
+    .box{
+        width: 1170px;
+        height: 480px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #767676;
+    }
+}
+.Sec7{
+    width: 100vw;
+    height: 862px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(180deg, #000000 0%, rgba(11, 19, 21, 0) 100%);
+    .Centr{
+        @include Sec7;
+    }
+}

@@ -1,0 +1,75 @@
+@mixin Sec5{
+    width: 1169px;
+    height: 620px;
+    display: flex;
+    position: relative;
+    align-items: flex-end;
+    .right{
+        width: 442px;
+        height: 540px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: whitesmoke;
+        position: relative;
+        z-index: 2;
+        .list{
+            width: 376px;
+            height: 440px;
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            justify-content: space-between;
+            .item{
+                width: 368px;
+                height: 64px;
+                display: flex;
+                flex-direction: column;
+                align-items: start;
+                justify-content: space-evenly;
+                p{
+                    font-size: 16px;
+                    color: #808080;
+                }
+                .row{
+                    width: 368px;
+                    height: 30px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    :nth-child(1){
+                        font-size: 20px;
+                        color: #0F1622;
+                    }
+                    :nth-child(2){
+                        font-size: 16px;
+                        color: #E3C08D;
+                    }
+                    :nth-child(3){
+                        font-size: 20px;
+                        color: #E3C08D;
+                    }
+                }
+            }
+        }
+    }
+    .left{
+        width: 815px;
+        height: 540px;
+        position: absolute; 
+        top: 0; 
+        right: 0; 
+        z-index: 1; 
+    }
+}
+.Sec5{
+    width: 100vw;
+    height: 780px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #0B0E11;
+    .Centr{
+        @include Sec5;
+    }
+}

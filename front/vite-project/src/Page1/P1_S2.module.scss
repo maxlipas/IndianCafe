@@ -1,0 +1,121 @@
+@mixin Sec2{
+    width: 1165px;
+    height: 602px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    .up{
+        width: 397px;
+        height: 112px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        p{
+            font-size: 36px;
+            color: #E3C08D;
+        }
+        h1{
+            font-size: 36px;
+            color: white;
+        }
+    }
+    .down{
+        width: 1165px;
+        height: 420px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        .kont1{
+            width: 570px;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #0D1518;
+            --cut: 40px;
+            clip-path: polygon(
+            var(--cut) 0,                  
+            100% 0,                        
+            100% calc(100% - var(--cut)),  
+            calc(100% - var(--cut)) 100%,  
+            0 100%,                        
+            0 var(--cut)                   
+            );
+            .item{
+                width: 455px;
+                height: 110px;
+                display: flex;
+                align-items: start;
+                justify-content: space-between;
+                .text{
+                    width: 375px;
+                    height: 97px;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: space-around;
+                    h1{
+                        font-size: 22px;
+                        color: #E3C08D;
+                    }
+                    p{
+                        font-size: 14px;
+                        color: #808080;
+                    }
+                }
+            }
+        }
+        .kont2{
+            width: 570px;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #0D1518;
+            --cut: 40px;
+            clip-path: polygon(
+            0 0,     
+            calc(100% - var(--cut)) 0, 
+            100% var(--cut), 
+            100% 100%,  
+            var(--cut) 100%,  
+            0 calc(100% - var(--cut))      
+            );
+            .item{
+                width: 455px;
+                height: 110px;
+                display: flex;
+                align-items: start;
+                justify-content: space-between;
+                .text{
+                    width: 375px;
+                    height: 97px;
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: space-around;
+                    h1{
+                        font-size: 22px;
+                        color: #E3C08D;
+                    }
+                    p{
+                        font-size: 14px;
+                        color: #808080;
+                    }
+                }
+            }
+        }
+    }
+}
+.Sec2{
+    width: 100vw;
+    height: 793px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #0B0E11;
+    .Centr{
+        @include Sec2;
+    }
+}

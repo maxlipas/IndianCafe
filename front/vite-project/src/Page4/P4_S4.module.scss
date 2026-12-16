@@ -1,0 +1,66 @@
+@mixin Sec4{
+    width: 1170px;
+    height: 431px;
+    display: flex;
+    position: relative;
+    align-items: center;
+    .right{
+        width: 410px;
+        height: 384px;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        justify-content: space-between;
+        position: relative;
+        z-index: 2;
+        :nth-child(1){
+            font-size: 36px;
+            color: #E3C08D;
+        }
+        h1{
+            font-size: 36px;
+            color: white;
+        }
+        :nth-child(3){
+            font-size: 16px;
+            color: #D4D4D4;
+        }
+        button{
+            width: 220px;
+            height: 60px;
+            background-color: #E3C08D;
+            border: none;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    }
+    .left{
+        width: 658px;
+        height: 431px;
+        background-color: #C4C4C4;
+        position: absolute; 
+        top: 0; 
+        right: 0; 
+        z-index: 1;
+        --cut: 80px;
+        clip-path: polygon(
+            var(--cut) 0,
+            100% 0,
+            100% 100%,
+            0 100%,
+            0 var(--cut)
+        );
+    }
+}
+.Sec4{
+    width: 100vw;
+    height: 631px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #0B0E11;
+    .Centr{
+        @include Sec4;
+    }
+}

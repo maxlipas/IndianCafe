@@ -1,0 +1,169 @@
+@mixin Sec2 {
+    width: 1170px;
+    height: 616px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .left {
+        width: 460px;
+        height: 560px;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        justify-content: space-between;
+
+        .top {
+            width: 460px;
+            height: 220px;
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            justify-content: space-between;
+
+            span {
+                font-size: 32px;
+                color: #E3C08D;
+            }
+            h1 {
+                font-size: 38px;
+                color: #FFFFFF;
+            }
+            p {
+                font-size: 16px;
+                color: #D4D4D4;
+                line-height: 1.5;
+            }
+        }
+
+        .contacts {
+            width: 460px;
+            height: 280px;
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            justify-content: space-between;
+
+            .row {
+                display: flex;
+                align-items: center;
+                gap: 25px;
+
+                .krug {
+                    width: 60px;
+                    height: 60px;
+                    border-radius: 50%;
+                    background-color: #E3C08D;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                }
+
+                .info {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 6px;
+
+                    h2 {
+                        font-size: 22px;
+                        color: #FFFFFF;
+                    }
+                    p {
+                        font-size: 14px;
+                        color: #D4D4D4;
+                    }
+                }
+            }
+        }
+    }
+
+    .right {
+        width: 570px;
+        height: 616px;
+        background-color: #E3C08D;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-evenly;
+        --cut: 85px;
+        clip-path: polygon(
+            0 0,
+            calc(100% - var(--cut)) 0,
+            100% var(--cut),
+            100% 100%,
+            0 100%
+        );
+
+        h1 {
+            font-size: 28px;
+            color: #FFFFFF;
+        }
+
+        .inputs {
+            width: 430px;
+            height: 360px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+
+            .inp, .half, .area {
+                background: none;
+                border: 1px solid #FFFFFF;
+                color: #FFFFFF;
+                font-size: 15px;
+                padding: 15px;
+                outline: none;
+
+                &::placeholder {
+                    color: #FFFFFF;
+                }
+            }
+
+            .inp {
+                width: 430px;
+                height: 48px;
+            }
+
+            .row {
+                width: 430px;
+                height: 48px;
+                display: flex;
+                justify-content: space-between;
+
+                .half {
+                    width: 205px;
+                    height: 48px;
+                }
+            }
+
+            .area {
+                width: 430px;
+                height: 155px;
+                resize: none;
+            }
+        }
+
+        .knopka {
+            width: 220px;
+            height: 60px;
+            background-color: #FFFFFF;
+            border: none;
+            color: #E3C08D;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    }
+}
+
+.Sec2 {
+    width: 100vw;
+    height: 816px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #0B0E11;
+
+    .Centr {
+        @include Sec2;
+    }
+}
