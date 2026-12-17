@@ -1,6 +1,6 @@
 @mixin Sec2{
-    width: 1171px;
-    height: 533px;
+    width: 1170px;
+    height: 530px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -10,18 +10,18 @@
         color: #E3C08D;
     }
     h1{
-        color: white;
         font-size: 36px;
+        color: white;
     }
     .list{
-        width: 1171px;
-        height: 351px;
+        width: 1170px;
+        height: 350px;
         display: flex;
         align-items: center;
         justify-content: space-between;
         .kont{
             width: 250px;
-            height: 351px;
+            height: 350px;
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -50,7 +50,7 @@
 }
 .Sec2{
     width: 100vw;
-    height: 733px;
+    height: 730px;
     display: flex;
     align-items: center;
     justify-content: center;

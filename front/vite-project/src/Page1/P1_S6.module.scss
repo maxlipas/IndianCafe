@@ -1,13 +1,13 @@
 .Sec6{
     width: 100vw;
-    height: 882px;
+    height: 880px;
     display: flex;
     align-items: center;
     justify-content: center;
     background-color: #0B0E11;
     .Centr{
         width: 1170px;
-        height: 682px;
+        height: 680px;
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -47,6 +47,7 @@
                     display: flex;
                     align-items: center;
                     justify-content: center;
+                    background-color: white;
                     --cut: 20px;
                     clip-path: polygon(
                     0 0,     
@@ -56,20 +57,19 @@
                     var(--cut) 100%,  
                     0 100%      
                     );
-                    background-color: white;
                     h1{
-                        color: black;
                         font-size: 16px;
+                        color: black;
                     }
                     .row{
-                        width: 254px;
+                        width: 250px;
                         height: 30px;
                         display: flex;
                         align-items: center;
                         justify-content: space-between;
                         p{
-                            color: #E3C08D;
                             font-size: 20px;
+                            color: #E3C08D;
                         }
                         h1{
                             font-size: 20px;
@@ -83,6 +83,7 @@
                 height: 500px;
                 display: flex;
                 align-items: end;
+                background-image: url(../assets/combo2.png);
                 --cut: 80px;
                 clip-path: polygon(
                 0 0,     
@@ -92,14 +93,14 @@
                 var(--cut) 100%,  
                 0 100%      
                 );
-                background-image: url(../assets/combo2.png);
                 .info{
                     width: 340px;
-                    height: 231px;
-                    padding: 10px;
+                    height: 230px;
                     display: flex;
-                    justify-content: space-between;
                     flex-direction: column;
+                    justify-content: space-between;
+                    padding: 10px;
+                    background-color: white;
                     --cut: 20px;
                     clip-path: polygon(
                     0 0,     
@@ -109,12 +110,11 @@
                     var(--cut) 100%,  
                     0 100%      
                     );
-                    background-color: white;
                     h1{
                         color: black;
                     }
                     .text{
-                        width: 161px;
+                        width: 160px;
                         height: 85px;
                         display: flex;
                         flex-direction: column;
@@ -125,15 +125,15 @@
                         }
                     }
                     .row{
-                        width: 254px;
+                        width: 250px;
                         height: 30px;
                         display: flex;
                         align-items: center;
                         justify-content: center;
                         gap: 20px;
                         p{
-                            color: #E3C08D;
                             font-size: 20px;
+                            color: #E3C08D;
                         }
                         h1{
                             font-size: 20px;
@@ -142,7 +142,7 @@
                     }
                     .price{
                         width: 105px;
-                        height: 36px;
+                        height: 40px;
                         display: flex;
                         align-items: end;
                         justify-content: space-evenly;
@@ -162,6 +162,7 @@
                 height: 500px;
                 display: flex;
                 align-items: end;
+                background-image: url(../assets/combo3.png);
                 --cut: 80px;
                 clip-path: polygon(
                 0 0,     
@@ -171,12 +172,12 @@
                 var(--cut) 100%,  
                 0 100%      
                 );
-                background-image: url(../assets/combo3.png);
                 .info{
                     width: 340px;
                     height: 70px;
                     display: flex;
                     align-items: center;
+                    background-color: white;
                     --cut: 20px;
                     clip-path: polygon(
                     0 0,     
@@ -186,20 +187,19 @@
                     var(--cut) 100%,  
                     0 100%      
                     );
-                    background-color: white;
                     h1{
                         color: black;
                     }
                     .row{
-                        width: 254px;
+                        width: 250px;
                         height: 30px;
                         display: flex;
                         align-items: center;
                         justify-content: center;
                         gap: 20px;
                         p{
-                            color: #E3C08D;
                             font-size: 20px;
+                            color: #E3C08D;
                         }
                         h1{
                             font-size: 20px;

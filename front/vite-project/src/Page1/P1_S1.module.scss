@@ -1,22 +1,22 @@
 .Sec1{
     width: 100vw;
     height: 810px;
-    background-image: url(../assets/heroBg.png);
-    background-size: cover;
-    background-repeat: no-repeat;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: space-around;
+    background-image: url(../assets/heroBg.png);
+    background-size: cover;
+    background-repeat: no-repeat;
     .Centr{
-        width: 1202px;
-        height: 474px;
+        width: 1200px;
+        height: 470px;
         display: flex;
         align-items: center;
         justify-content: space-between;
         .left{
-            width: 509px;
-            height: 356px;
+            width: 510px;
+            height: 360px;
             display: flex;
             flex-direction: column;
             align-items: start;
@@ -36,14 +36,14 @@
             .knopka{
                 width: 210px;
                 height: 60px;
-                color: white;
-                background-color: #A26100;
                 display: flex;
-                cursor: pointer;
                 align-items: center;
                 justify-content: center;
+                background-color: #A26100;
                 border: none;
                 font-size: 16px;
+                color: white;
+                cursor: pointer;
             }
         }
     }

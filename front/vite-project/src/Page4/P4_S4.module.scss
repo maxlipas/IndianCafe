@@ -1,12 +1,12 @@
 @mixin Sec4{
     width: 1170px;
-    height: 431px;
+    height: 430px;
     display: flex;
-    position: relative;
     align-items: center;
+    position: relative;
     .right{
         width: 410px;
-        height: 384px;
+        height: 380px;
         display: flex;
         flex-direction: column;
         align-items: start;
@@ -30,19 +30,19 @@
             height: 60px;
             background-color: #E3C08D;
             border: none;
-            color: white;
             font-size: 16px;
+            color: white;
             cursor: pointer;
         }
     }
     .left{
-        width: 658px;
-        height: 431px;
-        background-color: #C4C4C4;
+        width: 660px;
+        height: 430px;
         position: absolute; 
         top: 0; 
         right: 0; 
         z-index: 1;
+        background-color: #C4C4C4;
         --cut: 80px;
         clip-path: polygon(
             var(--cut) 0,
@@ -55,7 +55,7 @@
 }
 .Sec4{
     width: 100vw;
-    height: 631px;
+    height: 630px;
     display: flex;
     align-items: center;
     justify-content: center;

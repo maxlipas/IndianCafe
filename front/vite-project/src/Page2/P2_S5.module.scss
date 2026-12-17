@@ -1,34 +1,34 @@
 @mixin Sec5 {
     width: 1185px;
-    height: 708px;
+    height: 710px;
     display: flex;
-    position: relative;
     align-items: flex-end;
     justify-content: flex-start;
+    position: relative;
     .left {
         width: 490px;
-        height: 628px;
+        height: 630px;
         display: flex;
         flex-direction: column;
-        padding: 35px;
         justify-content: space-between;
-        background-color: white;
         position: relative;
         z-index: 2;
+        padding: 35px;
+        background-color: white;
         p {
             font-size: 40px;
             color: #E3C08D;
         }
         .list {
-            width: 402px;
+            width: 400px;
             height: 440px;
             display: flex;
             flex-direction: column;
             align-items: start;
             justify-content: space-between;
             .item {
-                width: 368px;
-                height: 64px;
+                width: 370px;
+                height: 60px;
                 display: flex;
                 flex-direction: column;
                 align-items: start;
@@ -38,7 +38,7 @@
                     color: #808080;
                 }
                 .row {
-                    width: 368px;
+                    width: 370px;
                     height: 30px;
                     display: flex;
                     align-items: center;
@@ -60,8 +60,8 @@
         }
     }
     .right {
-        width: 798px;
-        height: 676px;
+        width: 800px;
+        height: 680px;
         display: flex;
         flex-direction: column-reverse;
         align-items: flex-end;
@@ -71,7 +71,7 @@
         right: 0;
         z-index: 1;
         .photos {
-            width: 798px;
+            width: 800px;
             height: 310px;
             display: flex;
             flex-direction: row;
@@ -82,7 +82,7 @@
 }
 .Sec5 {
     width: 100vw;
-    height: 908px;
+    height: 910px;
     display: flex;
     align-items: center;
     justify-content: center;

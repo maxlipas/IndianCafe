@@ -1,12 +1,12 @@
 @mixin Sec7{
-    width: 1113px;
-    height: 452px;
+    width: 1110px;
+    height: 450px;
     display: flex;
     align-items: start;
     justify-content: space-between;
     .left{
         width: 510px;
-        height: 327px;
+        height: 330px;
         display: flex;
         flex-direction: column;
         justify-content: space-between;
@@ -19,13 +19,13 @@
             color: #FFFFFF;
         }
         :nth-child(3){
-            color:#D4D4D4;
             font-size: 16px;
+            color:#D4D4D4;
         }
     }
     .right{
-        width: 523px;
-        height: 452px;
+        width: 520px;
+        height: 450px;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -40,8 +40,8 @@
         0 100%      
         );
         .Centr{
-            width: 383px;
-            height: 352px;
+            width: 380px;
+            height: 350px;
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -51,12 +51,12 @@
             color: #FFFFFF;
         }
         .form {
-        width: 383px;
+        width: 380px;
         height: 260px;
         display: flex;
         flex-direction: column;
-        justify-content: space-between;
         align-items: center;
+        justify-content: space-between;
         .fullInput {
           width: 100%;
         }
@@ -73,13 +73,13 @@
         }
         input,
         select {
-          height: 42px;
+          height: 40px;
           padding: 0 12px;
+          box-sizing: border-box;
           background: transparent;
           border: 1px solid #FFFFFF;
-          color: #FFFFFF;
           font-size: 14px;
-          box-sizing: border-box;
+          color: #FFFFFF;
           outline: none;
 
           &::placeholder {
@@ -95,13 +95,13 @@
           cursor: pointer;
         }
         button {
-          margin-top: 8px;
           width: 175px;
-          height: 46px;
+          height: 50px;
+          margin-top: 8px;
           background-color: #FFFFFF;
-          color: #C79C5B;
           border: none;
           font-size: 14px;
+          color: #C79C5B;
           font-weight: 600;
           letter-spacing: 1px;
           cursor: pointer;
@@ -112,11 +112,11 @@
 }
 .Sec7{
     width: 100vw;
-    height: 652px;
-    background-color: #3F4242;
+    height: 650px;
     display: flex;
     align-items: center;
     justify-content: center;
+    background-color: #3F4242;
     .Centr{
         @include Sec7;
     }

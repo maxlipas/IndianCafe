@@ -1,27 +1,27 @@
 @mixin Sec2{
     width: 1170px;
-    height: 888px;
+    height: 890px;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: space-between;
     .top{
         width: 1170px;
-        height: 166px;
+        height: 170px;
         display: flex;
         align-items: end;
         justify-content: space-between;
         .right{
             width: 510px;
-            height: 104px;
+            height: 100px;
             p{
                 font-size: 16px;
                 color: #D4D4D4;
             }
         }
         .left{
-            width: 346px;
-            height: 166px;
+            width: 350px;
+            height: 170px;
             display: flex;
             flex-direction: column;
             align-items: start;
@@ -48,14 +48,14 @@
         );
     }
     .list{
-        width: 474px;
-        height: 116px;
+        width: 470px;
+        height: 120px;
         display: flex;
         align-items: center;
         justify-content: space-between;
         .item{
             width: 170px;
-            height: 116px;
+            height: 120px;
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -73,7 +73,7 @@
 }
 .Sec2{
     width: 100vw;
-    height: 1088px;
+    height: 1090px;
     display: flex;
     align-items: center;
     justify-content: center;

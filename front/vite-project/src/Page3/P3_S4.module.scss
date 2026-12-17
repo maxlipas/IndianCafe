@@ -1,12 +1,12 @@
 @mixin Sec4{
     width: 1170px;
-    height: 431px;
+    height: 430px;
     display: flex;
     align-items: start;
     justify-content: space-between;
     .left{
-        width: 432px;
-        height: 414px;
+        width: 430px;
+        height: 410px;
         display: flex;
         flex-direction: column;
         align-items: start;
@@ -16,20 +16,20 @@
             color: #E3C08D;
         }
         .list{
-            width: 432px;
+            width: 430px;
             height: 335px;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
             .item{
-                width: 432px;
-                height: 97px;
+                width: 430px;
+                height: 100px;
                 display: flex;
                 align-items: start;
                 justify-content: space-between;
                 .txt{
-                    width: 356px;
-                    height: 97px;
+                    width: 360px;
+                    height: 100px;
                     display: flex;
                     flex-direction: column;
                     align-items: start;
@@ -47,8 +47,8 @@
         }
     }
     .right{
-        width: 658px;
-        height: 431px;
+        width: 660px;
+        height: 430px;
         display: flex;
         align-items: center;
         justify-content: center;
@@ -57,7 +57,7 @@
 }
 .Sec4{
     width: 100vw;
-    height: 631px;
+    height: 630px;
     display: flex;
     align-items: center;
     justify-content: center;

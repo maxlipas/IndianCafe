@@ -1,18 +1,18 @@
 @mixin Sec3 {
     width: 1170px;
-    height: 651px;
+    height: 650px;
     display: flex;
     align-items: center;
     justify-content: space-between;
     .left {
-        width: 442px;
-        height: 512px;
-        background-color: #FFFFFF;
+        width: 440px;
+        height: 510px;
         display: flex;
         align-items: center;
         justify-content: center;
         position: relative;
         z-index: 2;
+        background-color: #FFFFFF;
         --cut: 55px;
         clip-path: polygon(
             var(--cut) 0,
@@ -65,20 +65,20 @@
     }
     .right {
         width: 845px;
-        height: 651px;
-        margin-left: -117px;
+        height: 650px;
         display: flex;
         align-items: flex-end;
         justify-content: space-between;
+        margin-left: -117px;
         .col {
             width: 415px;
-            height: 651px;
+            height: 650px;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
             .photo1 {
                 width: 415px;
-                height: 337px;
+                height: 340px;
                 background-color: #C4C4C4;
                 --cut: 75px;
                 clip-path: polygon(
@@ -97,7 +97,7 @@
             }
             .photo2 {
                 width: 415px;
-                height: 284px;
+                height: 280px;
                 background-color: #C4C4C4;
                 --cut: 75px;
                 clip-path: polygon(
@@ -116,7 +116,7 @@
         }
         .photo3 {
             width: 400px;
-            height: 498px;
+            height: 500px;
             background-color: #C4C4C4;
             --cut: 75px;
             clip-path: polygon(
@@ -136,7 +136,7 @@
 }
 .Sec3 {
     width: 100vw;
-    height: 851px;
+    height: 850px;
     display: flex;
     align-items: center;
     justify-content: center;

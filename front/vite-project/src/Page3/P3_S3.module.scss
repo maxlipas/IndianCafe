@@ -1,12 +1,12 @@
 @mixin Sec3{
     width: 1170px;
-    height: 634px;
+    height: 630px;
     display: flex;
     align-items: start;
     justify-content: space-between;
     .left{
-        width: 636px;
-        height: 561px;
+        width: 640px;
+        height: 560px;
         background-color: #C4C4C4;
         --cut: 70px;
         clip-path: polygon(
@@ -19,23 +19,23 @@
     }
     .right{
         width: 590px;
-        height: 481px;
-        margin-top: 153px;
-        margin-left: -56px;
+        height: 480px;
         display: flex;
         flex-direction: column;
         align-items: start;
         justify-content: space-between;
+        margin-top: 153px;
+        margin-left: -56px;
         img{
             margin-left: 90px;
         }
         .kont{
             width: 590px;
             height: 385px;
-            background-color: white;
             display: flex;
             align-items: center;
             justify-content: center;
+            background-color: white;
             --cut: 75px;
             clip-path: polygon(
                 0 0,
@@ -73,7 +73,7 @@
 }
 .Sec3{
     width: 100vw;
-    height: 834px;
+    height: 830px;
     display: flex;
     align-items: center;
     justify-content: center;
